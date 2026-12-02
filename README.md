@@ -28,6 +28,8 @@ Vercel is used to deploy this site: https://vercel.com/stefonsimmons-projects/ho
 This is a static-first generated (SSG) site. The **Home** and **Event Space Signup** pages are server-side rendered (SSR) due to interactivity needed to load Google CMS data.
 - Enabled SSR via [the Vercel Adapter](https://docs.astro.build/en/guides/deploy/vercel/#adapter-for-ssr)
 
+SSR is implemented using Astro actions and on-demand rendering within components 
+
 ## Project Structure
 - `src/pages/`: Each page is exposed as a `route` based on its file name.
 - `src/components/`: has Astro components used within `pages`
