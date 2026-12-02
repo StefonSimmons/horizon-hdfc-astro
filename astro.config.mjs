@@ -3,7 +3,7 @@ import vercel from '@astrojs/vercel/serverless';
 
 // https://astro.build/config
 export default defineConfig({
-    // SSG primarily. SSR where prerender is false
+    // SSR primarily. SSG where prerender is true
     output: 'server',
     adapter: vercel({
         webAnalytics: {
